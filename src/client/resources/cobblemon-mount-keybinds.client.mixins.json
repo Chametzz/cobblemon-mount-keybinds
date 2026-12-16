@@ -3,7 +3,17 @@
 	"package": "com.chametzz.client.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"ExampleClientMixin"
+		"ExampleClientMixin",
+		"HorseBehaviourMixin",
+		"JetBehaviourMixin",
+		"BirdBehaviourMixin",
+		"GliderBehaviourMixin",
+		"HelicopterBehaviourMixin",
+		"RocketBehaviourMixin",
+		"BoatBehaviourMixin",
+		"BurstBehaviourMixin",
+		"DolphinBehaviourMixin",
+		"SubmarineBehaviourMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

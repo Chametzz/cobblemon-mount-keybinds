@@ -17,6 +17,31 @@ repositories {
 		name = "ImpactDev"
 		url = "https://maven.impactdev.net/repository/development/"
 	}
+
+	maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+    }
+
+    maven {
+        name = "Quilt"
+        url = "https://maven.quiltmc.org/repository/release"
+    }
+
+    maven {
+        name = "Terraformers"
+        url = "https://maven.terraformersmc.com/"
+    }
+	
+	maven {
+        name = "Lenni0451"
+        url = "https://maven.lenni0451.net/everything"
+    }
+
+	maven {
+        name = "isXander's Maven"
+        url = "https://maven.isxander.dev/releases"
+    }
 }
 
 loom {
@@ -41,6 +66,10 @@ dependencies {
     modImplementation "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
 
     modImplementation "com.cobblemon:fabric:${project.cobblemon_version}"
+
+	modLocalRuntime "dev.isxander:controlify:2.5.2+1.21.1-fabric"
+
+	modLocalRuntime "net.lenni0451:Reflect:1.4.0"
 }
 
 processResources {
