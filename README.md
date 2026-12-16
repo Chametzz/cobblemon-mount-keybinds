@@ -1,4 +1,4 @@
-# Template Mod
+# Cobblemon Mount Keybinds
 
 ## Setup
 
