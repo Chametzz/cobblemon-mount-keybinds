@@ -11,15 +11,15 @@ class SubmarineBehaviourMixin {
 
     @ModifyVariable(method = ["rotationOnMouseXY"], at = [At("HEAD")], argsOnly = true, ordinal = 0)
     fun modifyMouseY(mouseY: Double): Double = when {
-        CobblemonMountKeybindsClient.cameraUpKey.isPressed -> -30.0
-        CobblemonMountKeybindsClient.cameraDownKey.isPressed -> 30.0
+        CobblemonMountKeybindsClient.cameraUpKey.isPressed -> -20.0
+        CobblemonMountKeybindsClient.cameraDownKey.isPressed -> 20.0
         else -> mouseY
     }
 
     @ModifyVariable(method = ["rotationOnMouseXY"], at = [At("HEAD")], argsOnly = true, ordinal = 1)
     fun modifyMouseX(mouseX: Double): Double = when {
-        CobblemonMountKeybindsClient.cameraRightKey.isPressed -> 30.0
-        CobblemonMountKeybindsClient.cameraLeftKey.isPressed -> -30.0
+        CobblemonMountKeybindsClient.cameraRightKey.isPressed -> 20.0
+        CobblemonMountKeybindsClient.cameraLeftKey.isPressed -> -20.0
         else -> mouseX
     }
 }

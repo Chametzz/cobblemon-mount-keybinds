@@ -59,10 +59,5 @@ object CobblemonMountKeybindsClient : ClientModInitializer {
                 "category.cobblemon-mount-keybinds"
             )
         )
-
-        // Actualiza el estado en cada tick, así el flanco se detecta aunque no estés montado
-        ClientTickEvents.END_CLIENT_TICK.register { _ ->
-            HorseSprintState.wasPressedLastTick = sprintKey.isPressed
-        }
     }
 }

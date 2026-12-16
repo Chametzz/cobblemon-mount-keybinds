@@ -6,12 +6,9 @@
 		"ExampleClientMixin",
 		"HorseBehaviourMixin",
 		"JetBehaviourMixin",
-		"BirdBehaviourMixin",
-		"GliderBehaviourMixin",
-		"HelicopterBehaviourMixin",
 		"RocketBehaviourMixin",
+		"BirdBehaviourMixin",
 		"BoatBehaviourMixin",
-		"BurstBehaviourMixin",
 		"DolphinBehaviourMixin",
 		"SubmarineBehaviourMixin"
 	],
